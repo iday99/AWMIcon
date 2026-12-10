@@ -1,0 +1,18 @@
+{
+  "payload": {
+    "product": "AIWMIcon",
+    "productUrl": "https://www.aiwenming.com",
+    "author": "爱文明",
+    "organization": "",
+    "repo": "",
+    "license": "AAL-1.0 (爱文明署名许可协议 1.0)",
+    "version": "1.0.0",
+    "commit": "unknown",
+    "branch": "unknown",
+    "buildTime": "2026-12-10T04:24:02.450Z",
+    "buildId": "build-1796876642275-ozbf2e",
+    "environment": "production"
+  },
+  "signature": "000000003d1e5ec9",
+  "algorithm": "Ed25519"
+}
