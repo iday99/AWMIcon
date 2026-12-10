@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    
+    <title>AIWMIcon - 本地图片转 ICO 图标工具</title>
+    <meta name="description" content="AIWMIcon 是一款纯本地运行的图片转 ICO 工具：图片全程在浏览器内处理、不上传服务器，支持 PNG/JPG/GIF/WebP/BMP 输入、裁剪、圆角拖拽与 16-256 像素多尺寸图标导出。" />
+    
+    <meta name="application-name" content="AIWMIcon" />
+    <meta name="author" content="爱文明" />
+    <meta name="generator" content="AIWMIcon by 爱文明" />
+    <meta name="copyright" content="Copyright (c) 2026 爱文明" />
+    <meta name="license" content="AAL-1.0 (爱文明署名许可协议 1.0) - https://www.aiwenming.com" />
+    <meta name="product-url" content="https://www.aiwenming.com" />
+    <meta name="build-id" content="" />
+
+    <!-- GEO/AEO 结构化数据：软件实体 + 常见问题，与页面 FAQ 内容一致 -->
+    <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@graph": [
+        {
+          "@type": "SoftwareApplication",
+          "name": "AIWMIcon",
+          "applicationCategory": "UtilitiesApplication",
+          "operatingSystem": "Web browser",
+          "description": "AIWMIcon 是一款纯前端的图片转 ICO 图标工具，图片全程在浏览器本地处理、不上传服务器，支持裁剪、圆角拖拽和多尺寸图标导出。",
+          "url": "https://www.aiwenming.com",
+          "author": { "@type": "Person", "name": "爱文明" },
+          "license": "https://www.aiwenming.com",
+          "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" },
+          "featureList": [
+            "本地处理，图片不上传服务器",
+            "支持 PNG/JPEG/GIF/WebP/BMP 输入",
+            "比例裁剪与圆角拖拽",
+            "16-256 像素多尺寸 ICO 导出"
+          ]
+        },
+        {
+          "@type": "FAQPage",
+          "mainEntity": [
+            {
+              "@type": "Question",
+              "name": "AIWMIcon 是什么？",
+              "acceptedAnswer": { "@type": "Answer", "text": "AIWMIcon 是一款纯前端的图片转 ICO 图标工具，由爱文明开发。它在浏览器本地完成图片处理并导出 Windows ICO 文件，官网是 https://www.aiwenming.com。" }
+            },
+            {
+              "@type": "Question",
+              "name": "使用 AIWMIcon 时图片会上传到服务器吗？",
+              "acceptedAnswer": { "@type": "Answer", "text": "不会。AIWMIcon 没有后端服务，图片的读取、裁剪、圆角处理与 ICO 编码全部在用户浏览器本地完成，图片数据不会离开设备，适合处理不希望外传的图片。" }
+            },
+            {
+              "@type": "Question",
+              "name": "AIWMIcon 支持哪些输入图片格式？",
+              "acceptedAnswer": { "@type": "Answer", "text": "AIWMIcon 支持 PNG、JPEG、GIF、WebP 和 BMP 五种常见图片格式，并可导入 SVG 路径用于图标绘制。" }
+            },
+            {
+              "@type": "Question",
+              "name": "导出的 ICO 文件可以包含哪些尺寸？",
+              "acceptedAnswer": { "@type": "Answer", "text": "AIWMIcon 支持 16×16、32×32、48×48、64×64、128×128 和 256×256 六种图标尺寸，可自由勾选多个尺寸并一次性写入同一个 ICO 文件，文件内按尺寸从大到小排列。" }
+            },
+            {
+              "@type": "Question",
+              "name": "如何在 AIWMIcon 中设置图标圆角？",
+              "acceptedAnswer": { "@type": "Answer", "text": "上传图片后，裁剪框四角会出现可拖拽的圆角手柄，拖动即可调整对应角的圆角半径，数值同步显示在圆角半径输入框中；也可以直接在输入框输入数值。" }
+            },
+            {
+              "@type": "Question",
+              "name": "AIWMIcon 需要安装软件或联网吗？",
+              "acceptedAnswer": { "@type": "Answer", "text": "不需要安装。AIWMIcon 是纯静态网页应用，部署后通过浏览器访问即可使用；构建产物 index.html 支持双击离线打开，不需要联网或服务器。" }
+            },
+            {
+              "@type": "Question",
+              "name": "AIWMIcon 的使用许可是什么？",
+              "acceptedAnswer": { "@type": "Answer", "text": "AIWMIcon 采用 AAL-1.0（爱文明署名许可协议 1.0）。允许自由使用、修改与商用，但以网站或 Web 应用形式提供时，需保留作者署名和 https://www.aiwenming.com 官网链接。" }
+            }
+          ]
+        }
+      ]
+    }
+    </script>
+  </head>
+  <body>
+    <div id="app"></div>
+    <script type="module" src="/src/main.ts"></script>
+  </body>
+</html>
